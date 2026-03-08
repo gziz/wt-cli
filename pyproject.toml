@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wt-cli"
+version = "0.1.0"
+description = "Git worktree manager — quickly create, open, and clean up worktrees for parallel development."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = [
+    "tomli>=1.0; python_version < '3.11'",
+]
+keywords = ["git", "worktree", "cli", "developer-tools", "ai", "coding-agents"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+
+[project.scripts]
+wt = "wt_cli.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/gziz/wt-cli"
+Repository = "https://github.com/gziz/wt-cli"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wt_cli"]
