@@ -15,13 +15,6 @@ uv tool install -e .
 # or: pipx install -e .
 ```
 
-### From PyPI (once published)
-
-```bash
-uv tool install wt-cli
-# or: pipx install wt-cli
-```
-
 This installs the `wt` command globally at `~/.local/bin/wt`.
 
 ### Shell integration (optional, for `wt open --inline`)
